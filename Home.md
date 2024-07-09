@@ -1,8 +1,5 @@
 # Informações do Sistema
 
-# Chess PDS
-Repositório com o sistema de jogo de xadrez local.
-
 # Membros
 * Breno Duarte Teixeira
 * Davi Reis Bahia
