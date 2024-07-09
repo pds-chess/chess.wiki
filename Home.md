@@ -1,13 +1,13 @@
 # Informações do Sistema
 
-# Membros
+## Membros
 * Breno Duarte Teixeira
 * Davi Reis Bahia
 * Daniel Zanuncio Dias Castro
 * Enzo Santana Guimaraes Moreira
 * Leônidas José Furtado Braga
 
-# Tópicos
+## Tópicos
 * [Estrutura do Projeto]()
 * [Principais Features]()
 * [Dificuldades]()
