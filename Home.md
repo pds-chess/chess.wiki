@@ -8,9 +8,9 @@
 * Leônidas José Furtado Braga
 
 ## Tópicos
-* [Estrutura do Projeto]()
-* [Principais Features]()
-* [Dificuldades]()
-* [Backlog do Produto]()
-* [Requisitos Funcionais]()
-* [Cartões CRC]()
+* [Estrutura do Projeto]
+* [Principais Features]
+* [Dificuldades]
+* [Backlog do Produto]
+* [Requisitos Funcionais]
+* [Cartões CRC]
