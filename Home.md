@@ -9,8 +9,8 @@
 
 ## Tópicos
 * [Estrutura do Projeto]()
-* [Principais Features]()
-* [Dificuldades]()
-* [Backlog do Produto]()
-* [Requisitos Funcionais]()
-* [Cartões CRC]()
+* [Principais Features](https://github.com/pds-chess/chess/wiki/Principais-Features)
+* [Dificuldades](https://github.com/pds-chess/chess/wiki/Dificuldades)
+* [Backlog do Produto](https://github.com/pds-chess/chess/wiki/Backlog-do-Produto)
+* [Requisitos Funcionais](https://github.com/pds-chess/chess/wiki/Requisitos-Funcionais)
+* [Cartões CRC](https://github.com/pds-chess/chess/wiki/Cartões-CRC)
