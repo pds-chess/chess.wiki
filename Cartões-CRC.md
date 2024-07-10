@@ -94,7 +94,7 @@
 ## Match
  * ### Requisitos:
   1. Iniciar uma partida
-  2. Determinar qual jogador é “Branco” e qual é “Preto”
+  2. Determinar qual jogador usará as peças brancas e qual usará as pretas
   3. Dizer quando o jogo terminou e mostrar quem ganhou ou se empatou
   4. Receber o movimento de uma peça e mostrar o tabuleiro atualizado;
  * ### Colaborações:
