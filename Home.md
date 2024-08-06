@@ -8,7 +8,7 @@
 * Leônidas José Furtado Braga
 
 ## Tópicos
-* [Estrutura do Projeto]()
+* [Estrutura do Projeto](https://github.com/pds-chess/chess/wiki/Estrutura-do-Projeto)
 * [Principais Features](https://github.com/pds-chess/chess/wiki/Principais-Features)
 * [Dificuldades](https://github.com/pds-chess/chess/wiki/Dificuldades)
 * [Backlog do Produto](https://github.com/pds-chess/chess/wiki/Backlog-do-Produto)
